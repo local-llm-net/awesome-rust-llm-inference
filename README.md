@@ -55,6 +55,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [async-openai](https://github.com/64bit/async-openai) - Async Rust client for the OpenAI API, usable with OpenAI-compatible local servers through a custom base URL.
 - [Clowd](https://github.com/local-llm-net/clowd) - CPU-first desktop assistant for local models built with Tauri and Rust; it has no release yet (maintained by the list authors).
 - [llmprogram-rs](https://github.com/goodput-dev/llmprogram-rs) - Rust library for LLM programs defined in YAML, with schema-validated inputs and outputs and templated prompts (maintained by the list authors' affiliates).
+- [ollama-rs](https://github.com/pepperoni21/ollama-rs) - Rust client library for the Ollama API.
 - [Rig](https://github.com/0xPlaygrounds/rig) - Rust library for building LLM applications and agents across providers, including local ones.
 
 ## Related lists
