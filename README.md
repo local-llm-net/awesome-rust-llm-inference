@@ -40,7 +40,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [candle-vllm](https://github.com/EricLBuehler/candle-vllm) - Serving platform built on Candle with an OpenAI-compatible API server for local models.
 - [Shimmy](https://github.com/Michael-A-Kuykendall/shimmy) - Local GGUF inference server and CLI with an OpenAI-compatible API.
 - [simllm](https://github.com/goodput-dev/simllm) - Synthetic LLM provider in Rust that answers in the OpenAI, Anthropic and other providers' wire formats, for testing gateways and clients (maintained by the list authors' affiliates).
-- [smid](https://github.com/local-llm-net/smid) - Research libraries that compile a known LLM deployment into an immutable bundle and serve it through an OpenAI-compatible runtime (maintained by the list authors).
+- [smid](https://github.com/skelf-labs/smid) - Research libraries that compile a known LLM deployment into an immutable bundle and serve it through an OpenAI-compatible runtime (maintained by Skelf Labs, an affiliate of the list authors).
 - [Text Embeddings Inference](https://github.com/huggingface/text-embeddings-inference) - Hugging Face server for text embedding, reranking and sequence classification models.
 - [ultrallm](https://github.com/goodput-dev/ultrallm) - OpenAI-compatible LLM gateway in Rust with about 50 provider integrations, including local servers such as Ollama and vLLM (maintained by the list authors' affiliates).
 
